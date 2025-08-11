@@ -1,0 +1,89 @@
+html,body{
+    margin: 0;
+    height: 100%;
+    font-family: Lato,sans-serif;
+    color:#1d0202
+}
+
+
+
+.menu {
+    font-size: 25px;
+    background-color: #ffe02f;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    font-family:sans-serif;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+   
+}
+.menu li{margin: 0 20px;}
+
+
+
+
+.parallax1{
+    position: relative;
+    background-image:url("./img/festalegar.jpg");
+    height: 100%;
+    opacity: 0.90;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover ;
+}
+.caption{
+    position:absolute ;
+    left: 0;
+    top: 50%;
+    width:100% ;
+    text-align: center;
+}
+.caption span.border{
+    /*alteera as caracteristicas do testo cor de fundo, texto,espacamento,tamanho da fonte e espaçamento entre os caracteres */
+    background-color: red;
+    color: white;
+    padding: 20px;
+    font-size: 25px;
+    letter-spacing: 10px;
+}
+.box1{
+    background-color: rgb(62, 143, 255);
+    text-align: justify;
+    padding: 50px 80px;
+}
+.parallax2{
+    position: relative;
+    background-image:url("./img/comidasss.jpeg");
+    height: 100%;
+    opacity: 0.90;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;/*caso a imagem seja maior que a imagem não seja repetida para os lados*/
+    background-size:cover ;/*redimensiono a imagem de forma que ocupe a area visivel da tela */
+}
+
+.parallax3{
+    position: relative;
+    background-image:url("./img/melhor.webp");
+    height: 100%;
+    opacity: 0.90;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;/*caso a imagem seja maior que a imagem não seja repetida para os lados*/
+    background-size:cover ;/*redimensiono a imagem de forma que ocupe a area visivel da tela */
+}
+
+
+.box2{
+    background-color: rgb(68, 255, 80);
+    text-align: justify;
+    padding: 50px 80px;
+     font-size: 22px;
+}
